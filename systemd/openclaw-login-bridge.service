@@ -1,0 +1,16 @@
+[Unit]
+Description=OpenClaw Login Bridge Beta demo service
+Requires=openclaw-login-bridge.socket
+After=openclaw-login-bridge.socket
+
+[Service]
+ExecStart=/usr/bin/node /opt/openclaw-login-bridge/demo-service.js
+DynamicUser=yes
+User=oc-login-demo
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+UMask=0077

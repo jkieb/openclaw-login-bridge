@@ -1,0 +1,12 @@
+[Unit]
+Description=OpenClaw Login Bridge Beta demo socket
+
+[Socket]
+ListenStream=/run/openclaw-login-bridge.sock
+SocketUser=root
+SocketGroup=openclaw-login-bridge
+SocketMode=0660
+RemoveOnStop=yes
+
+[Install]
+WantedBy=sockets.target

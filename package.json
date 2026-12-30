@@ -1,0 +1,17 @@
+{
+  "name": "@jkieb/openclaw-login-bridge",
+  "version": "0.1.0-beta.1",
+  "description": "BETA, no warranty: OpenClaw Unix-socket bridge for a simulated login service",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=26.15.1 <27" },
+  "os": ["linux"],
+  "files": ["index.js", "client.js", "demo-service.js", "systemd", "openclaw.plugin.json"],
+  "scripts": { "test": "node --test" },
+  "peerDependencies": { "openclaw": "2026.12.24" },
+  "openclaw": {
+    "extensions": ["./index.js"],
+    "compat": { "pluginApi": "2026.12.24", "minGatewayVersion": "2026.12.24" },
+    "build": { "openclawVersion": "2026.12.24", "pluginSdkVersion": "2026.12.24" }
+  }
+}
