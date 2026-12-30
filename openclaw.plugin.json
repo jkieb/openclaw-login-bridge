@@ -2,7 +2,7 @@
   "id": "login-bridge",
   "name": "Login Bridge (Beta)",
   "description": "Simulated login requests via a local Unix socket. Beta, no warranty. No real credentials or sessions.",
-  "categories": ["automation"],
+  "categories": ["other"],
   "contracts": { "tools": ["login_bridge_request"] },
   "toolMetadata": { "login_bridge_request": { "optional": true } },
   "activation": { "onStartup": true },
